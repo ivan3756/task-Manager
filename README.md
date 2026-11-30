@@ -1,4 +1,4 @@
-# Task Manager — запуск без Maven и Gradle
+# Task Manager
 
 Приложение рассчитано на **Windows и JDK 21**. Maven и Gradle не используются.
 
