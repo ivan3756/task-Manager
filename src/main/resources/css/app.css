@@ -1,0 +1,24 @@
+.root-pane { -fx-background-color: #f5f6f8; -fx-font-family: "Segoe UI", sans-serif; }
+.sidebar { -fx-background-color: #ffffff; -fx-border-color: #e4e7ec; -fx-border-width: 0 1 0 0; }
+.brand { -fx-text-fill: #202939; -fx-font-size: 17px; -fx-font-weight: bold; }
+.nav-button { -fx-background-color: transparent; -fx-text-fill: #475467; -fx-font-size: 14px; -fx-alignment: CENTER_LEFT; -fx-padding: 11 12; -fx-background-radius: 6; }
+.nav-button:hover { -fx-background-color: #f0f2f5; -fx-text-fill: #202939; }
+.heading { -fx-text-fill: #202939; -fx-font-size: 27px; -fx-font-weight: bold; }
+.section-title { -fx-text-fill: #344054; -fx-font-size: 15px; -fx-font-weight: bold; }
+.muted { -fx-text-fill: #667085; }
+.text-field, .text-area, .combo-box, .date-picker, .spinner { -fx-background-color: white; -fx-border-color: #d0d5dd; -fx-border-radius: 6; -fx-background-radius: 6; -fx-text-fill: #344054; -fx-prompt-text-fill: #98a2b3; }
+.primary-button { -fx-background-color: #315fce; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 6; -fx-padding: 10 15; }
+.primary-button:hover { -fx-background-color: #244da9; }
+.table-view, .list-view { -fx-background-color: white; -fx-control-inner-background: white; -fx-border-color: #e4e7ec; -fx-border-radius: 6; -fx-background-radius: 6; }
+.table-view .column-header-background { -fx-background-color: #f9fafb; }
+.table-view .column-header, .table-view .filler { -fx-background-color: #f9fafb; -fx-border-color: #eaecf0; }
+.table-view .column-header .label { -fx-text-fill: #475467; -fx-font-weight: bold; }
+.table-row-cell { -fx-background-color: white; -fx-text-background-color: #344054; -fx-border-color: transparent transparent #f0f1f3 transparent; }
+.table-row-cell:odd { -fx-background-color: #fcfcfd; }
+.table-row-cell:selected { -fx-background-color: #eaf0ff; }
+.list-cell { -fx-background-color: white; -fx-text-fill: #344054; -fx-padding: 10; -fx-border-color: transparent transparent #eaecf0 transparent; }
+.list-cell:filled:selected { -fx-background-color: #eaf0ff; }
+.stat-card, .lane { -fx-background-color: white; -fx-border-color: #e4e7ec; -fx-border-radius: 7; -fx-background-radius: 7; -fx-padding: 15; }
+.stat-value { -fx-text-fill: #202939; -fx-font-size: 24px; -fx-font-weight: bold; }
+.dialog-pane { -fx-background-color: #ffffff; }
+.dialog-pane .label { -fx-text-fill: #344054; }
